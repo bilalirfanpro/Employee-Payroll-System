@@ -1,0 +1,6 @@
+# Build artifacts
+*.o
+*.exe
+payroll
+tests/test_payroll
+build/
